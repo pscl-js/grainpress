@@ -1,0 +1,24 @@
+# Local build, scratch and test output
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.dylib
+*.dll
+.pytest_cache/
+.mpl/
+# Never add downloaded research inputs or regenerated evidence to source.
+input/
+cache/
+preview/
+preview.zarr/
+reproduced/
+*.zarr/
+*.tif
+*.tiff
+*.npy
+mesh_checksums.json
+chunk_checksums.json
+sites.json
+measurements.json
